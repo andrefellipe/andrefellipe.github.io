@@ -2,7 +2,7 @@ Title: About
 
 ## Who I am
 
-Hello, I'm Andre and I'm a Solutions Architect at AWS. I act as a trusted advisor for enterprise customers that want flexible and resilient cloud-based solutions.
+Hello, I'm Andre and I'm a Platform Engineer with over 6 years of IT experience. I act as a trusted advisor for customers that want flexible and resilient Platform Engineering and AI practices.
 
 I'm also a B. Eng. from the Federal University of Rio Grande do Norte, Brazil.
 

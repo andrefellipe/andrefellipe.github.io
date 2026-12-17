@@ -8,3 +8,4 @@ output/*
 content/.DS_Store
 content/images/.DS_Store
 __pycache__
+.venv/

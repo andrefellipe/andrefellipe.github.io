@@ -49,7 +49,9 @@ SOCIAL = (('linkedin', 'https://www.linkedin.com/in/andrefellipe/'),
         )
 
 STATIC_PATHS = ['images', 'extra']
-ARTICLE_EXCLUDES = ['extra']
+# content/output and content/images/output hold old builds; don't parse or publish them
+ARTICLE_EXCLUDES = ['extra', 'output', 'images']
+STATIC_EXCLUDES = ['images/output']
 EXTRA_PATH_METADATA = {
         'extra/CNAME': {'path': 'CNAME'},
         'extra/favicon.ico': {'path': 'favicon.ico'},

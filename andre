@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# andre reload [port]      preview the site locally, rebuilding on every change
+# andre deploy [message]   build the site, commit and push the source, then publish to andrefellipe.com
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+
+die() { echo "andre: $*" >&2; exit 1; }
+
+setup() {
+  # (Re)create the Python environment when it's missing or the pins changed.
+  if [[ ! -e .venv/.ready || requirements.txt -nt .venv/.ready ]]; then
+    command -v uv >/dev/null || die "uv is required: brew install uv"
+    uv venv --quiet --clear --python 3.12 .venv
+    uv pip install --quiet --python .venv/bin/python -r requirements.txt
+    touch .venv/.ready
+  fi
+  # Three posts include source files from this repo; without it they vanish from the build.
+  [[ -d ../dip/src ]] || die "missing ../dip, run: gh repo clone andrefellipe/dip '$(dirname "$PWD")/dip'"
+}
+
+reload() {
+  local port=${1:-8000}
+  if lsof -nP -iTCP:"$port" -sTCP:LISTEN >/dev/null; then
+    die "port $port is already in use (is 'andre reload' running elsewhere?). Try: andre reload 8001"
+  fi
+  exec .venv/bin/pelican content -s pelicanconf.py -o output --autoreload --listen --port "$port"
+}
+
+deploy() {
+  local message=$*
+  out=$(mktemp -d)
+  trap 'rm -rf "$out"' EXIT
+
+  # --fatal errors: a post that fails to build must stop the deploy, not disappear from the site.
+  .venv/bin/pelican content -s pelicanconf.py -o "$out" --fatal errors ||
+    die "build failed, nothing was deployed"
+
+  # Save the source first, so everything live is also in git.
+  if [[ -n $(git status --porcelain) ]]; then
+    echo "Changes to commit:"
+    git status --short
+    [[ -n $message ]] || read -r -p "Commit message (empty to cancel): " message || true
+    [[ -n $message ]] || die "no commit message, nothing was deployed"
+    git add --all
+    git commit --quiet -m "$message"
+  fi
+  git push origin HEAD || die "couldn't push the source, nothing was deployed (try: git pull --rebase)"
+
+  # GitHub Pages serves the master branch; the source lives on pelican.
+  git fetch --quiet origin master
+  .venv/bin/ghp-import "$out" -b master -m "Deploy $(git rev-parse --short HEAD)" --push
+  echo "Deployed. https://andrefellipe.com should update in a minute or so."
+}
+
+case "${1:-}" in
+  reload) setup; reload "${2:-}" ;;
+  deploy) shift; setup; deploy "$@" ;;
+  *) sed -n '2,3s/^# //p' andre; exit 1 ;;
+esac
