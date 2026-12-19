@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="HandheldFriendly" content="True" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+
+  <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro|Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
+
+    <link rel="stylesheet/less" type="text/css" href="./theme/stylesheet/style.less">
+    <script src="//cdnjs.cloudflare.com/ajax/libs/less.js/2.5.1/less.min.js" type="text/javascript"></script>
+
+  <link rel="stylesheet" type="text/css" href="./theme/pygments/native.min.css">
+  <link rel="stylesheet" type="text/css" href="./theme/font-awesome/css/font-awesome.min.css">
+
+
+    <link href="https://andrefellipe.com/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Andre Fellipe Atom">
+
+
+
+
+    <!-- Chrome, Firefox OS and Opera -->
+    <meta name="theme-color" content="#333333">
+    <!-- Windows Phone -->
+    <meta name="msapplication-navbutton-color" content="#333333">
+    <!-- iOS Safari -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <!-- Microsoft EDGE -->
+    <meta name="msapplication-TileColor" content="#333333">
+
+<meta name="author" content="Andre Fellipe da Silva" />
+<meta name="description" content="I built a Python library about oil wells. This post was written to the sound of Queen&#39;s Hot Space. You can listen one of the songs here." />
+<meta name="keywords" content="rodlift">
+
+<meta property="og:site_name" content="Andre Fellipe"/>
+<meta property="og:title" content="Under Pressure"/>
+<meta property="og:description" content="I built a Python library about oil wells. This post was written to the sound of Queen&#39;s Hot Space. You can listen one of the songs here."/>
+<meta property="og:locale" content="en_US.utf8"/>
+<meta property="og:url" content="./rodlift.html"/>
+<meta property="og:type" content="article"/>
+<meta property="article:published_time" content="2026-12-19 10:43:00-03:00"/>
+<meta property="article:modified_time" content="2026-12-19 10:43:00-03:00"/>
+<meta property="article:author" content="./author/andre-fellipe-da-silva.html">
+<meta property="article:section" content="work"/>
+<meta property="article:tag" content="rodlift"/>
+<meta property="og:image" content="https://andrefellipe.com/images/badge.jpeg">
+
+  <title>Andre Fellipe &ndash; Under Pressure</title>
+
+</head>
+<body>
+  <aside>
+    <div>
+      <a href=".">
+        <img src="https://andrefellipe.com/images/badge.jpeg" alt="Andre Fellipe" title="Andre Fellipe">
+      </a>
+      <h1><a href=".">Andre Fellipe</a></h1>
+
+<p>made on the internet</p>
+      <nav>
+        <ul class="list">
+          <li><a href="./pages/about.html">About</a></li>
+          <li><a href="./pages/contact.html">Contact</a></li>
+
+        </ul>
+      </nav>
+
+      <ul class="social">
+        <li><a class="sc-linkedin" href="https://www.linkedin.com/in/andrefellipe/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
+        <li><a class="sc-github" href="https://github.com/andrefellipe/" target="_blank"><i class="fa fa-github"></i></a></li>
+        <li><a class="sc-envelope-o" href="mailto:andrefellipern@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a></li>
+      </ul>
+    </div>
+
+
+  </aside>
+  <main>
+
+    <nav>
+      <a href=".">    Home
+</a>
+
+      <a href="/archives.html">Archives</a>
+      <a href="/categories.html">Categories</a>
+
+      <a href="https://andrefellipe.com/feeds/all.atom.xml">    Atom
+</a>
+
+    </nav>
+
+<article class="single">
+  <header>
+      
+    <h1 id="rodlift">Under Pressure</h1>
+    <p>
+          Posted on Dec 19, 2026 in <a href="./category/work.html">work</a>
+
+
+    </p>
+  </header>
+
+
+  <div>
+    <p>It's called <a class="reference external" href="https://github.com/andrefellipe/rodlift">rodlift</a>, it's open source, and version 1.0.0 came out on December 15.</p>
+<p>Let me back up a little.</p>
+<p>During my time at the Federal University of Rio Grande do Norte, I participated in a project where I refactored FORTRAN 77 code to Java to develop a set of tools to develop sucker-rod pumping systems. It ended up being part of a larger library and application with Spring Boot and Angular. Recently, I decided to redo the work in Python and release a package with such library, an experiment on how to develop packages and software engineering best practices with the help of Artificial Intelligence. Thanks, Claude Code.</p>
+<p>I am not sure if you know, but many oil wells don't flow by themselves. Something has to lift the oil to the surface, and the classic something is the sucker-rod pump: the pumpjack, the nodding donkey you've probably seen in some movie, moving a string of steel rods up and down inside the well, with a small pump at the bottom, sometimes more than a kilometre down. It's the oldest way of lifting oil from a well and the one with the most installations in the world.</p>
+<p>To design one of these wells, or to figure out why one stopped behaving, engineers chain together a bunch of published methods: the properties of the oil, gas and water; the pressure along the tubing as the mixture flows up; how much the reservoir delivers at a given pressure; the wave equation of the rod string, which stretches like a giant rubber band (a very heavy, very expensive rubber band); the geometry of the pumping unit; the torque on its gearbox.</p>
+<p>Here's the thing that bothered me: the methods are public, most of them for decades. The code mostly isn't. It lives in commercial programs, in spreadsheets and in programs written inside companies and universities, which nobody else can read, test or build upon. When I looked around, I found open-source code for fluid properties and for flow in pipes, but not a package you can pip install that predicts how a rod pump behaves inside its well.</p>
+<p>So, I created rodlift. What's inside:</p>
+<ul class="simple">
+<li>Black-oil fluid properties, with the classic correlations (Standing, Vazquez–Beggs, Glasø and friends);</li>
+<li>25 multiphase pressure-gradient correlations, from Beggs–Brill to Hagedorn–Brown, plus pressure and temperature traverses along wells and pipelines;</li>
+<li>A rod-pump simulator based on the damped wave equation, which predicts the dynamometer cards at the surface and at the pump;</li>
+<li>Diagnosis of a measured card, pumping-unit kinematics, gearbox torque, and checks of the rods and the unit against their ratings;</li>
+<li>Inflow performance and nodal analysis, to find where a well actually operates.</li>
+</ul>
+<p>It looks like this:</p>
+<div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">rodlift</span> <span class="kn">import</span> <span class="n">units</span>
+<span class="kn">from</span> <span class="nn">rodlift.pvt</span> <span class="kn">import</span> <span class="n">BlackOil</span>
+
+<span class="n">oil</span> <span class="o">=</span> <span class="n">BlackOil</span><span class="p">(</span><span class="n">api</span><span class="o">=</span><span class="mf">30.0</span><span class="p">,</span> <span class="n">gas_sg</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span> <span class="n">gor</span><span class="o">=</span><span class="mf">60.0</span><span class="p">)</span>  <span class="c1"># GOR in m³/m³</span>
+<span class="n">state</span> <span class="o">=</span> <span class="n">oil</span><span class="o">.</span><span class="n">properties</span><span class="p">(</span><span class="n">pressure</span><span class="o">=</span><span class="mf">15e6</span><span class="p">,</span> <span class="n">temperature</span><span class="o">=</span><span class="n">units</span><span class="o">.</span><span class="n">degc_to_k</span><span class="p">(</span><span class="mf">70.0</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;bubble point: </span><span class="si">{</span><span class="n">state</span><span class="o">.</span><span class="n">bubble_point</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1e6</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> MPa&quot;</span><span class="p">)</span>
+</pre></div>
+<p>That prints 12.23 MPa as the bubble point. Everything goes in and comes out in SI units, and there are converters for oilfield units if your brain thinks in psi and barrels per day.</p>
+<p>The part I'm proudest of, though, isn't a feature. It's the checking.</p>
+<p>Every method in rodlift is implemented as published and checked against its source: the worked examples printed in the papers and books, other open-source packages where they have the same method, and physical identities that must hold no matter what. Fun fact I learned along the way: the sources don't always agree with each other. The same correlation sometimes shows up with different constants in one book and in another, and whoever writes it again picks one, often without saying which. The verification <a class="reference external" href="https://rodlift.andrefellipelabs.com/latest/verification/">page</a> lists every difference found and which version rodlift follows.</p>
+<p>How close do these methods get to real wells? That's a different question, with a repository of its own: <a class="reference external" href="https://github.com/andrefellipe/rodlift-well-study">rodlift-well-study</a> runs all 25 gradient correlations on the measured wells of two published papers, and anyone can clone it and run it again.</p>
+<p>What's next? The next release, which I'm working on right now, adds a command-line program and a server for AI assistants, through the Model Context Protocol. The idea is simple: when you ask an assistant for the bubble point of an oil, it shouldn't make up a correlation from memory. It should call one that was checked.</p>
+<p>If you work with artificial lift, teach it or study it, give it a try:</p>
+<div class="highlight"><pre><span></span><span class="gp">$ </span>pip<span class="w"> </span>install<span class="w"> </span>rodlift
+</pre></div>
+<p>The <a class="reference external" href="https://rodlift.andrefellipelabs.com">documentation</a> is in English and in Brazilian Portuguese, and the code is on GitHub. Issues, questions and complaints are welcome.</p>
+<p>I will keep updating it here in more informal fashion about the next steps of this project.</p>
+
+  </div>
+  <div class="tag-cloud">
+    <p>
+      <a href="./tag/rodlift.html">rodlift</a>
+    </p>
+  </div>
+
+  <div class="center social-share">
+    <p>    Like this article? Share it with your friends!
+</p>
+    <div class="addthis_native_toolbox"></div>
+    <div class="addthis_sharing_toolbox"></div>
+    <div class="addthis_inline_share_toolbox"></div>
+  </div>
+
+
+    <div class="addthis_relatedposts_inline"></div>
+
+
+<!-- Disqus -->
+<div id="disqus_thread"></div>
+<script type="text/javascript">
+    var disqus_shortname = 'andrefellipe';
+    (function() {
+        var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+        dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+    })();
+</script>
+<noscript>
+        Please enable JavaScript to view comments.
+
+</noscript>
+<!-- End Disqus -->
+</article>
+
+    <footer>
+<p>
+  &copy;  2018 - This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>
+</p>
+<p>    Powered by <a href="http://getpelican.com" target="_blank">Pelican</a> - <a href="https://github.com/alexandrevicenzi/flex" target="_blank">Flex</a> theme by <a href="http://alexandrevicenzi.com" target="_blank">Alexandre Vicenzi</a>
+</p><p>
+  <a rel="license"
+     href="http://creativecommons.org/licenses/by-sa/4.0/"
+     target="_blank">
+    <img alt="Creative Commons License"
+         title="Creative Commons License"
+         style="border-width:0"
+           src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png"
+         width="80"
+         height="15"/>
+  </a>
+</p>    </footer>
+  </main>
+
+
+    <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5ba05ddbeb328e87" async="async"></script>
+
+
+<script type="application/ld+json">
+{
+  "@context" : "http://schema.org",
+  "@type" : "Blog",
+  "name": " Andre Fellipe ",
+  "url" : ".",
+  "image": "https://andrefellipe.com/images/badge.jpeg",
+  "description": "Andre's personal site"
+}
+</script>
+
+</body>
+</html>
