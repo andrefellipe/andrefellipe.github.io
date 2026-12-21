@@ -46,9 +46,9 @@ The part I'm proudest of, though, isn't a feature. It's the checking.
 
 Every method in rodlift is implemented as published and checked against its source: the worked examples printed in the papers and books, other open-source packages where they have the same method, and physical identities that must hold no matter what. Fun fact I learned along the way: the sources don't always agree with each other. The same correlation sometimes shows up with different constants in one book and in another, and whoever writes it again picks one, often without saying which. The verification page_ lists every difference found and which version rodlift follows.
 
-How close do these methods get to real wells? That's a different question, with a repository of its own: rodlift-well-study_ runs all 25 gradient correlations on the measured wells of two published papers, and anyone can clone it and run it again.
+How close do these methods get to real wells? That's a different question, with a repository of its own. rodlift-well-study_ runs all 25 gradient correlations on the measured wells of two published papers, and anyone can clone it and run it again.
 
-What's next? The next release, which I'm working on right now, adds a command-line program and a server for AI assistants, through the Model Context Protocol. The idea is simple: when you ask an assistant for the bubble point of an oil, it shouldn't make up a correlation from memory. It should call one that was checked.
+What's next? The next release, which I'm working on right now, adds a CLI and a MCP server. The idea is simple: when you ask an assistant for the bubble point of an oil, it shouldn't make up a correlation from memory. It should call one that was checked.
 
 If you work with artificial lift, teach it or study it, give it a try:
 
