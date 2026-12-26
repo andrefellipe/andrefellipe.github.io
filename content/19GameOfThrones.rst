@@ -5,7 +5,7 @@ Game of Thrones (Season 1)
 :modified: 2026-12-22 18:41
 :tags: tv, game-of-thrones
 :category: tv
-:slug: game-of-thrones
+:slug: got-s01
 :authors: Andre Fellipe da Silva
 :summary: The same thing I did with **Spider-Man: The Animated Series**, now with **Game of Thrones**. This post was written to the sound of Tame Impala's `Deadbeat`_. You can listen to one of the songs here_.
 
