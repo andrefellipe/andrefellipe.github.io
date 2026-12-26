@@ -29,7 +29,7 @@ Here's what the user can do with it:
 
 You can see **The Swapper** in action below:
 
-.. image:: images/05-01-TheSwapperDemo.gif
+.. image:: images/05-01-TheSwapperDemo.webp
   :alt: Animated .gif that shows the user opening an image, swapping its regions and saving the new image.
   :align: center
 

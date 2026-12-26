@@ -16,7 +16,7 @@ Bob Richardson directed all episodes.
 **Guilty**
 **********
 
-.. image:: images/15-01-S04E01-guilty.png
+.. image:: images/15-01-S04E01-guilty.webp
   :alt: Shot from the first episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -33,7 +33,7 @@ Guilt is a strong sentiment that drives Spider-Man for most of the premiere. Fla
 **The Cat**
 ***********
 
-.. image:: images/15-02-S04E02-cat.png
+.. image:: images/15-02-S04E02-cat.webp
   :alt: Shot from the second episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -50,7 +50,7 @@ Felicia Hardy was always an interesting presence throughout the series, but it i
 **The Black Cat**
 *****************
 
-.. image:: images/15-03-S04E03-black.png
+.. image:: images/15-03-S04E03-black.webp
   :alt: Shot from the third episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -67,7 +67,7 @@ The Black Cat is now officially with us. Kingpin develops the serum to create th
 **The Return of Kraven**
 ************************
 
-.. image:: images/15-04-S04E04-kraven.png
+.. image:: images/15-04-S04E04-kraven.webp
   :alt: Shot from the fourth episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -82,7 +82,7 @@ A good story needs a good villain. While the addition of the Black Cat is adding
 **Partners**
 ************
 
-.. image:: images/15-05-S04E05-partners.png
+.. image:: images/15-05-S04E05-partners.webp
   :alt: Shot from the fifth episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -99,7 +99,7 @@ The fourth season of **Spider-Man: TAS** relies a lot on the dynamic between Spi
 **The Awakening**
 *****************
 
-.. image:: images/15-06-S04E06-awakening.png
+.. image:: images/15-06-S04E06-awakening.webp
   :alt: Shot from the sixth episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -116,7 +116,7 @@ As expected since Felicia Hardy is a major plot point, Morbius returns in vampir
 **The Vampire Queen**
 *********************
 
-.. image:: images/15-07-S04E07-queen.png
+.. image:: images/15-07-S04E07-queen.webp
   :alt: Shot from the seventh episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -133,7 +133,7 @@ More people return, but no spark is seen. This is the theme of the season so far
 **The Return of the Green Goblin**
 **********************************
 
-.. image:: images/15-08-S04E08-goblin.png
+.. image:: images/15-08-S04E08-goblin.webp
   :alt: Shot from the eighth episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -148,7 +148,7 @@ Harry Osborn snaps and the Green Goblin is once again terrorizing our hero. This
 **The Haunting of Mary Jane Watson**
 ************************************
 
-.. image:: images/15-09-S04E09-haunting.png
+.. image:: images/15-09-S04E09-haunting.webp
   :alt: Shot from the ninth episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -165,7 +165,7 @@ Fun fact: the ending of this episode is one of my earliest childhood memories. S
 **The Lizard King**
 *******************
 
-.. image:: images/15-10-S04E10-lizard.png
+.. image:: images/15-10-S04E10-lizard.webp
   :alt: Shot from the tenth episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -182,7 +182,7 @@ The lizards want to take over the world. It is interesting how the fourth season
 **The Prowler**
 ***************
 
-.. image:: images/15-11-S04E11-prowler.png
+.. image:: images/15-11-S04E11-prowler.webp
   :alt: Shot from the eleventh episode of the fourth season of the Spider-Man 1994 television series.
   :align: center
 

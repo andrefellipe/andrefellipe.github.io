@@ -23,7 +23,7 @@ The most unfortunate part of everything was the fact that when we got to the fro
 
 So, yeah, I look kind of stupid in the picture.
 
-.. image:: images/07-01-Team-Picture.jpeg
+.. image:: images/07-01-Team-Picture.webp
   :alt: The whole team receiving the medals.
   :align: center
 

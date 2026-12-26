@@ -23,7 +23,7 @@ With this great news in mind, let's talk about how we can work with pixels using
 
 You can see the **Playing with Pixels** application in action below:
 
-.. image:: images/04-01-PlayingWithPixelsDemo.gif
+.. image:: images/04-01-PlayingWithPixelsDemo.webp
   :alt: Animated .gif that shows the user opening an image, changing it to black, then to red, then to its negative, then restoring back to the original. Then, the user applies the negative to only one area and saves the new image.
   :align: center
 

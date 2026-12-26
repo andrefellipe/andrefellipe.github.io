@@ -16,7 +16,7 @@ Bob Richardson directed all episodes.
 **The Wedding**
 ***************
 
-.. image:: images/16-01-S05E01-wedding.png
+.. image:: images/16-01-S05E01-wedding.webp
   :alt: Shot from the first episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -33,7 +33,7 @@ Mary Jane Watson and Peter Parker are ready to tie the knot, but there are major
 **Six Forgotten Warriors: Chapter I**
 **************************************
 
-.. image:: images/16-02-S05E02-warriors.png
+.. image:: images/16-02-S05E02-warriors.webp
   :alt: Shot from the second episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -48,7 +48,7 @@ Now, let's add a little bit of the Cold War to the show. Peter Parker's parents 
 **Unclaimed Legacy**
 ********************
 
-.. image:: images/16-03-S05E03-legacy.png
+.. image:: images/16-03-S05E03-legacy.webp
   :alt: Shot from the third episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -63,7 +63,7 @@ Our hero heads to Moscow and all the trouble possible follows him there. Kingpin
 **Secrets of the Six**
 **********************
 
-.. image:: images/16-04-S05E04-secrets.png
+.. image:: images/16-04-S05E04-secrets.webp
   :alt: Shot from the fourth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -78,7 +78,7 @@ The world's tackiest super heroes are revealed. The Six Forgotten Warriors backs
 **The Six Fight Again**
 ***********************
 
-.. image:: images/16-05-S05E05-six.png
+.. image:: images/16-05-S05E05-six.webp
   :alt: Shot from the fifth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -93,7 +93,7 @@ The Six American Warriors. The Insidious Six. Red Skull's family. Spider-Man. Go
 **The Price of Heroism**
 ************************
 
-.. image:: images/16-06-S05E06-heroism.png
+.. image:: images/16-06-S05E06-heroism.webp
   :alt: Shot from the sixth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -108,7 +108,7 @@ The Doomsday device is our friend... Elektro, the ultimate weapon. This is an in
 **The Return of Hydro-Man: Part One**
 *************************************
 
-.. image:: images/16-07-S05E07-hydro.png
+.. image:: images/16-07-S05E07-hydro.webp
   :alt: Shot from the seventh episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -125,7 +125,7 @@ So... that ending, huh? Hydro-Man returns and we have what appeared to be a pain
 **The Return of Hydro-Man: Part Two**
 *************************************
 
-.. image:: images/16-08-S05E08-hydro2.png
+.. image:: images/16-08-S05E08-hydro2.webp
   :alt: Shot from the eighth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -142,7 +142,7 @@ Now, that's emotion. After multiple episodes putting Peter Parker in a happy rom
 **Arrival**
 ***********
 
-.. image:: images/16-09-S05E09-arrival.png
+.. image:: images/16-09-S05E09-arrival.webp
   :alt: Shot from the ninth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -157,7 +157,7 @@ Secret Wars is one of Marvel's biggest ever arcs and the show's courage to put i
 **The Gauntlet of the Red Skull**
 *********************************
 
-.. image:: images/16-10-S05E10-gauntlet.png
+.. image:: images/16-10-S05E10-gauntlet.webp
   :alt: Shot from the tenth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -172,7 +172,7 @@ The main aspect of the Secret War is showing how Spider-Man is a leader of peopl
 **Doom**
 ********
 
-.. image:: images/16-11-S05E11-doom.png
+.. image:: images/16-11-S05E11-doom.webp
   :alt: Shot from the eleventh episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -187,7 +187,7 @@ Well, the Secret War is over. Good has won. The final episode of the storyline e
 **I Really, Really Hate Clones**
 ********************************
 
-.. image:: images/16-12-S05E12-clones.png
+.. image:: images/16-12-S05E12-clones.webp
   :alt: Shot from the twelfth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 
@@ -204,7 +204,7 @@ The Clone Saga, but good. The final arc of the show does a spin on the infamous 
 **Farewell, Spider-Man**
 ************************
 
-.. image:: images/16-13-S05E13-farewell.png
+.. image:: images/16-13-S05E13-farewell.webp
   :alt: Shot from the thirteenth episode of the fifth season of the Spider-Man 1994 television series.
   :align: center
 

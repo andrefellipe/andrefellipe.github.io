@@ -16,7 +16,7 @@ Bob Richardson directed all episodes.
 **Doctor Strange**
 ******************
 
-.. image:: images/14-01-S03E01-strange.png
+.. image:: images/14-01-S03E01-strange.webp
   :alt: Shot from the first episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -31,7 +31,7 @@ Family is a fundamental aspect of any iteration of the Spider-Man story and the 
 **Make a Wish**
 ***************
 
-.. image:: images/14-02-S03E02-madame.png
+.. image:: images/14-02-S03E02-madame.webp
   :alt: Shot from the second episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -48,7 +48,7 @@ Family is a fundamental aspect of any iteration of the Spider-Man story and the 
 **Attack of the Octobot**
 *************************
 
-.. image:: images/14-03-S03E03-taina.png
+.. image:: images/14-03-S03E03-taina.webp
   :alt: Shot from the third episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -63,7 +63,7 @@ Spider-Man loses his memory and begins an uneasy alliance with Dr. Octopus befor
 **Enter the Green Goblin**
 **************************
 
-.. image:: images/14-04-S03E04-goblin.png
+.. image:: images/14-04-S03E04-goblin.webp
   :alt: Shot from the fourth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -80,7 +80,7 @@ The third season of **Spider-Man: TAS** has every episode with the prefix The Si
 **Rocket Racer**
 ****************
 
-.. image:: images/14-05-S03E05-rocket.png
+.. image:: images/14-05-S03E05-rocket.webp
   :alt: Shot from the fifth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -96,7 +96,7 @@ You are not your thoughts. Whenever a thought comes to your head, good or bad, y
 
 **Framed**
 **********                                                                                                      
-.. image:: images/14-06-S03E06-framed.png
+.. image:: images/14-06-S03E06-framed.webp
   :alt: Shot from the sixth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -115,7 +115,7 @@ One of the best parts of the show is how Spider-Man interacts with other charact
 **The Man Without Fear**
 ************************
 
-.. image:: images/14-07-S03E07-fear.png
+.. image:: images/14-07-S03E07-fear.webp
   :alt: Shot from the seventh episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -132,7 +132,7 @@ The one where Kingpin almost gets caught. One of the final moments of this episo
 **The Ultimate Slayer**
 ***********************
 
-.. image:: images/14-08-S03E08-slayer.png
+.. image:: images/14-08-S03E08-slayer.webp
   :alt: Shot from the eighth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -149,7 +149,7 @@ Kingpin tries to strike back with the creation of the Ultimate Slayer. The serie
 **Tombstone**
 *************
 
-.. image:: images/14-09-S03E09-tombstone.png
+.. image:: images/14-09-S03E09-tombstone.webp
   :alt: Shot from the ninth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -166,7 +166,7 @@ Well, it is a formula that works, so why not repeat it? This time, we have Tombs
 **Venom Returns**
 *****************
 
-.. image:: images/14-10-S03E10-venom.png
+.. image:: images/14-10-S03E10-venom.webp
   :alt: Shot from the tenth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -181,7 +181,7 @@ The title says it all. Venom is back and one of the show's best character return
 **Carnage**
 ***********
 
-.. image:: images/14-11-S03E11-carnage.png
+.. image:: images/14-11-S03E11-carnage.webp
   :alt: Shot from the eleventh episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -196,7 +196,7 @@ Spider-Man, Venom, Carnage, Iron Man, Mordo, Dr. Kafka and Dormammu all together
 **The Spot**
 ************
 
-.. image:: images/14-12-S03E12-spot.png
+.. image:: images/14-12-S03E12-spot.webp
   :alt: Shot from the twelfth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -211,7 +211,7 @@ Spider-Man, Venom, Carnage, Iron Man, Mordo, Dr. Kafka and Dormammu all together
 **Goblin War!**
 ***************
 
-.. image:: images/14-13-S03E13-war.png
+.. image:: images/14-13-S03E13-war.webp
   :alt: Shot from the thirteen episode of the third season of the Spider-Man 1994 television series.
   :align: center
 
@@ -226,7 +226,7 @@ The Goblin War! The time dilation accelerator remains an important plot point fo
 **Turning Point**
 *****************
 
-.. image:: images/14-14-S03E14-turning.png
+.. image:: images/14-14-S03E14-turning.webp
   :alt: Shot from the fourteenth episode of the third season of the Spider-Man 1994 television series.
   :align: center
 

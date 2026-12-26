@@ -19,7 +19,7 @@ Anyway, today we'll build an application where the user can choose a file from i
 
 You can see the final result below:
 
-.. image:: images/03-01-ImageViewer.png
+.. image:: images/03-01-ImageViewer.webp
   :alt: Screenshot of the Image Viewer application showing a picture of Bossypants, Tina Fey's autobiography.
   :align: center
 

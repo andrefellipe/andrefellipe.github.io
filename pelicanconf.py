@@ -52,6 +52,9 @@ STATIC_PATHS = ['images', 'extra']
 # content/output and content/images/output hold old builds; don't parse or publish them
 ARTICLE_EXCLUDES = ['extra', 'output', 'images']
 STATIC_EXCLUDES = ['images/output']
+# Build drafts next to the published posts (not in drafts/), so their images/... paths work
+DRAFT_URL = 'draft-{slug}.html'
+DRAFT_SAVE_AS = 'draft-{slug}.html'
 EXTRA_PATH_METADATA = {
         'extra/CNAME': {'path': 'CNAME'},
         'extra/favicon.ico': {'path': 'favicon.ico'},

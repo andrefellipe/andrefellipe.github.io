@@ -14,7 +14,7 @@ It is not news to people close to me that I wrote about TV series and movies thr
 **Blinders**
 ************
 
-.. image:: images/17-01-S01E15-blinders.png
+.. image:: images/17-01-S01E15-blinders.webp
   :alt: Screenshot of episode fifteen of the first season of Friday Night Lights.
   :align: center
 
@@ -31,7 +31,7 @@ For a show full of different and complementary themes, it is no wonder magic hap
 **Leave No One Behind**
 ***********************
 
-.. image:: images/17-05-S02E14-leave-no-one-behind.png
+.. image:: images/17-05-S02E14-leave-no-one-behind.webp
   :alt: Screenshot of episode fourteen of the second season of Friday Night Lights.
   :align: center
 
@@ -48,7 +48,7 @@ Saracen's life and the Panthers' season are falling apart. In a complicated seco
 **Thanksgiving**
 ****************
 
-.. image:: images/17-02-S04E13-thanksgiving.png
+.. image:: images/17-02-S04E13-thanksgiving.webp
   :alt: Screenshot of episode thirteen of the fourth season of Friday Night Lights.
   :align: center
 
@@ -65,7 +65,7 @@ Nothing beats a good underdog story. After being kicked out of the Panthers, Coa
 **Always**
 **********
 
-.. image:: images/17-03-S05E13-always.png
+.. image:: images/17-03-S05E13-always.webp
   :alt: Screenshot of episode thirteen of the fifth season of Friday Night Lights.
   :align: center
 
@@ -82,7 +82,7 @@ The final "move on". For a show that put its characters through so much, the las
 **Wind Sprints**
 ****************
 
-.. image:: images/17-04-S01E03-wind-sprints.png
+.. image:: images/17-04-S01E03-wind-sprints.webp
   :alt: Screenshot of episode three of the first season of Friday Night Lights.
   :align: center
 
@@ -99,7 +99,7 @@ The first season of the show starts with incredibly high expectations for the fo
 **Underdogs**
 *************
 
-.. image:: images/17-06-S03E12-underdogs.png
+.. image:: images/17-06-S03E12-underdogs.webp
   :alt: Screenshot of episode twelve of the third season of Friday Night Lights.
   :align: center
 
@@ -116,7 +116,7 @@ The Dillon Panthers go into the State Championship as underdogs against one of t
 **State**
 *********
 
-.. image:: images/17-07-S01E22-state.png
+.. image:: images/17-07-S01E22-state.webp
   :alt: Screenshot of episode twenty-two of the first season of Friday Night Lights.
   :align: center
 
@@ -135,7 +135,7 @@ The first season of the show is the best one and it ends on the highest of notes
 **The Son**
 ***********
 
-.. image:: images/17-08-S04E05-the-son.png
+.. image:: images/17-08-S04E05-the-son.webp
   :alt: Screenshot of episode five of the fourth season of Friday Night Lights.
   :align: center
 
@@ -152,7 +152,7 @@ Saracen was always my favorite character in Friday Night Lights. The “all-poli
 **Pilot**
 *********
 
-.. image:: images/17-09-S01E01-pilot.png
+.. image:: images/17-09-S01E01-pilot.webp
   :alt: Screenshot of episode one of the first season of Friday Night Lights.
   :align: center
 

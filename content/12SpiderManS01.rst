@@ -18,7 +18,7 @@ Bob Richardson directed all episodes.
 **Night of the Lizard**
 ***********************
 
-.. image:: images/12-01-S01E01-lizard.png
+.. image:: images/12-01-S01E01-lizard.webp
   :alt: Shot from the first episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -35,7 +35,7 @@ The pilot is a solid episode. All of the usual suspects, J. Jonah Jameson, Aunt 
 **The Spider Slayer**
 *********************
 
-.. image:: images/12-02-S01E02-slayer.png
+.. image:: images/12-02-S01E02-slayer.webp
   :alt: Shot from the second episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -92,7 +92,7 @@ The script meshes well the protagonist's personal relationship with Felicia alon
 **The Menace of Mysterio**
 **************************
 
-.. image:: images/12-05-S01E05-mysterio.png
+.. image:: images/12-05-S01E05-mysterio.webp
   :alt: Shot from the fifth episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -109,7 +109,7 @@ In this episode we also see one of the main components of the Spider-Man story b
 **The Sting of the Scorpion**
 *****************************
 
-.. image:: images/12-06-S01E06-scorpion.png
+.. image:: images/12-06-S01E06-scorpion.webp
   :alt: Shot from the sixth episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -126,7 +126,7 @@ For a cartoon that has only twenty minutes to tell a story, **Spider-Man: TAS** 
 **Kraven the Hunter**
 *********************
 
-.. image:: images/12-07-S01E07-kraven.png
+.. image:: images/12-07-S01E07-kraven.webp
   :alt: Shot from the seventh episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -147,7 +147,7 @@ Basically, a safari with a corny villain that ends with Kraven getting an antido
 **The Alien Costume, Part 1**
 *****************************
 
-.. image:: images/12-08-S01E08-alien-1.png
+.. image:: images/12-08-S01E08-alien-1.webp
   :alt: Shot from the eight episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -168,7 +168,7 @@ A great start to this multi-part episode and Peter slow descent into madness - a
 **The Alien Costume, Part 2**
 *****************************
 
-.. image:: images/12-09-S01E09-alien-2.png
+.. image:: images/12-09-S01E09-alien-2.webp
   :alt: Shot from the ninth episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -197,7 +197,7 @@ Oh, and, once again, Eddie Brock gets the short end of the stick. But now he has
 **The Alien Costume, Part 3**
 *****************************
 
-.. image:: images/12-10-S01E10-alien-3.png
+.. image:: images/12-10-S01E10-alien-3.webp
   :alt: Shot from the tenth episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -216,7 +216,7 @@ This story arc is impressive because Peter gets to show a lot of different emoti
 **The Hobgoblin, Part 1**
 *************************
 
-.. image:: images/12-11-S01E11-hobgoblin-1.png
+.. image:: images/12-11-S01E11-hobgoblin-1.webp
   :alt: Shot from the eleventh episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -233,7 +233,7 @@ This is a weird episode because it doesn't care much about providing a backstory
 **The Hobgoblin, Part 2**
 *************************
 
-.. image:: images/12-12-S01E12-hobgoblin-2.png
+.. image:: images/12-12-S01E12-hobgoblin-2.webp
   :alt: Shot from the twelfth episode of the Spider-Man 1994 television series.
   :align: center
 
@@ -250,7 +250,7 @@ While nothing is as good as **The Alien Costume** arc, the Hobgoblin's arc has i
 **Day of the Chameleon**
 ************************
 
-.. image:: images/12-13-S01E13-chameleon.png
+.. image:: images/12-13-S01E13-chameleon.webp
   :alt: Shot from the thirteenth episode of the Spider-Man 1994 television series.
   :align: center
 

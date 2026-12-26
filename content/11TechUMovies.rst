@@ -33,7 +33,7 @@ This text is not about the **best** movies that I watched during this period. It
 **Twilight Zone: The Movie (1983)**
 ***********************************
 
-.. image:: images/11-02-twilight.png
+.. image:: images/11-02-twilight.webp
   :alt: Shot from the movie Twilight Zone, made in 1983
   :align: center
 
@@ -52,7 +52,7 @@ This text is not about the **best** movies that I watched during this period. It
 **Spoorloos (1988)**
 ***********************************
 
-.. image:: images/11-03-vanishing.png
+.. image:: images/11-03-vanishing.webp
   :alt: Shot from the movie Spoorloos, made in 1988
   :align: center
 
@@ -71,7 +71,7 @@ This text is not about the **best** movies that I watched during this period. It
 **A Quiet Place (2018)**
 ************************
 
-.. image:: images/11-04-quiet.png
+.. image:: images/11-04-quiet.webp
   :alt: Shot from the movie A Quiet Place, made in 2018
   :align: center
 
@@ -109,7 +109,7 @@ This text is not about the **best** movies that I watched during this period. It
 **Drag Me to Hell (2009)**
 **************************
 
-.. image:: images/11-06-hell.png
+.. image:: images/11-06-hell.webp
   :alt: Shot from the movie Drag Me to Hell, made in 2009
   :align: center
 
@@ -128,7 +128,7 @@ This text is not about the **best** movies that I watched during this period. It
 **El Secreto de sus Ojos (2009)**
 *********************************
 
-.. image:: images/11-07-eyes.png
+.. image:: images/11-07-eyes.webp
   :alt: Shot from the movie El Secreto de sus Ojos, made in 2009
   :align: center
 
@@ -147,7 +147,7 @@ This text is not about the **best** movies that I watched during this period. It
 **Enron: The Smartest Guys in the Room (2005)**
 ***********************************************
 
-.. image:: images/11-08-enron.png
+.. image:: images/11-08-enron.webp
   :alt: Shot from the movie Enron: The Smartest Guys in the Room, made in 2005
   :align: center
 
@@ -166,7 +166,7 @@ This text is not about the **best** movies that I watched during this period. It
 **Spirited Away (2001)**
 ************************
 
-.. image:: images/11-09-spirited.png
+.. image:: images/11-09-spirited.webp
   :alt: Shot from the movie Spirited Away, made in 2001
   :align: center
 
@@ -185,7 +185,7 @@ This text is not about the **best** movies that I watched during this period. It
 **The Apartment (1960)**
 ************************
 
-.. image:: images/11-10-apartment.png
+.. image:: images/11-10-apartment.webp
   :alt: Shot from the movie The Apartment, made in 1960
   :align: center
 

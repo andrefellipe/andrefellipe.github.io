@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # andre reload [port]      preview the site locally, rebuilding on every change
 # andre deploy [message]   build the site, commit and push the source, then publish to andrefellipe.com
+# andre images             compress large images now (deploy also does this)
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 
@@ -18,6 +19,31 @@ setup() {
   [[ -d ../dip/src ]] || die "missing ../dip, run: gh repo clone andrefellipe/dip '$(dirname "$PWD")/dip'"
 }
 
+# Screenshots from a Retina Mac are 3000px PNGs of 5-7 MB each. Turn every image over 300 KB into a
+# WebP at most 1920px wide (the theme never shows them wider), point the posts at the new file and
+# move the original to the Trash.
+compress_images() {
+  local f webp old new
+  shopt -s nocaseglob nocasematch
+  for f in content/images/*.{png,jpg,jpeg,gif}; do
+    [[ -f $f && $(stat -f %z "$f") -gt 307200 ]] || continue
+    command -v cwebp >/dev/null || die "cwebp is required: brew install webp"
+    webp=${f%.*}.webp
+    [[ ! -e $webp ]] || die "can't compress $f: $webp already exists"
+    if [[ $f == *.gif ]]; then
+      gif2webp -quiet -lossy -q 75 -m 6 -mixed "$f" -o "$webp.tmp"
+    else
+      cwebp -quiet -mt -q 80 -m 6 -resize 1920 0 -resize_mode down_only -metadata icc "$f" -o "$webp.tmp"
+    fi
+    mv "$webp.tmp" "$webp"
+    old=images/${f##*/} new=images/${webp##*/}
+    { grep -rlF --exclude-dir=output --include='*.rst' --include='*.md' "$old" content || true; } |
+      while read -r post; do sed -i '' "s|${old//./\\.}|$new|g" "$post"; done
+    echo "Compressed $old: $(( $(stat -f %z "$f") / 1024 )) KB -> $(( $(stat -f %z "$webp") / 1024 )) KB"
+    trash "$f"
+  done
+}
+
 reload() {
   local port=${1:-8000}
   if lsof -nP -iTCP:"$port" -sTCP:LISTEN >/dev/null; then
@@ -31,6 +57,7 @@ deploy() {
   out=$(mktemp -d)
   trap 'rm -rf "$out"' EXIT
 
+  compress_images
   # --fatal errors: a post that fails to build must stop the deploy, not disappear from the site.
   .venv/bin/pelican content -s pelicanconf.py -o "$out" --fatal errors ||
     die "build failed, nothing was deployed"
@@ -55,5 +82,6 @@ deploy() {
 case "${1:-}" in
   reload) setup; reload "${2:-}" ;;
   deploy) shift; setup; deploy "$@" ;;
-  *) sed -n '2,3s/^# //p' andre; exit 1 ;;
+  images) compress_images ;;
+  *) sed -n '2,4s/^# //p' andre; exit 1 ;;
 esac

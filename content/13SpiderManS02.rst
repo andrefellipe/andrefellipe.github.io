@@ -18,7 +18,7 @@ Bob Richardson directed all episodes.
 **The Insidious Six**
 *********************
 
-.. image:: images/13-01-S02E01-six.png
+.. image:: images/13-01-S02E01-six.webp
   :alt: Shot from the first episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -35,7 +35,7 @@ New characters such as Michael Morbius and Silvermane are introduced in small bi
 **Battle of the Insidious Six**
 *******************************
 
-.. image:: images/13-02-S02E02-six-battle.png
+.. image:: images/13-02-S02E02-six-battle.webp
   :alt: Shot from the second episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -52,7 +52,7 @@ The second part of the Insidious Six storylines delivers after the good setup in
 **Hydro-Man**
 *************
 
-.. image:: images/13-03-S02E03-hydro-man.png
+.. image:: images/13-03-S02E03-hydro-man.webp
   :alt: Shot from the third episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -69,7 +69,7 @@ This is the first episode where Spider-Man is only here for the action since the
 **The Mutant Agenda**
 *********************
 
-.. image:: images/13-04-S02E04-mutant.png
+.. image:: images/13-04-S02E04-mutant.webp
   :alt: Shot from the fourth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -86,7 +86,7 @@ Now the season raises the stakes. **The Mutant Agenda** brings the X-Men and all
 **Mutants' Revenge**
 ********************
 
-.. image:: images/13-05-S02E05-revenge.png
+.. image:: images/13-05-S02E05-revenge.webp
   :alt: Shot from the fifth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -103,7 +103,7 @@ Spider-Man is a lonely hero. While he has partners that can help him when a dang
 **Morbius**
 ***********
 
-.. image:: images/13-06-S02E06-morbius.png
+.. image:: images/13-06-S02E06-morbius.webp
   :alt: Shot from the sixth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -120,7 +120,7 @@ Well, it did not. **Morbius** becomes a vampire-like creature after messing with
 **Enter the Punisher**
 **********************
 
-.. image:: images/13-07-S02E07-punisher.png
+.. image:: images/13-07-S02E07-punisher.webp
   :alt: Shot from the seventh episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -135,7 +135,7 @@ The hunt is on. Punisher shows up to get Spider-Man thinking the six-arms wall c
 **Duel of the Hunters**
 ***********************
 
-.. image:: images/13-08-S02E08-hunters.png
+.. image:: images/13-08-S02E08-hunters.webp
   :alt: Shot from the eight episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -150,7 +150,7 @@ The Man-Spider storyline reaches a conclusion in explosive fashion, with all the
 **Blade, the Vampire Hunter**
 *****************************
 
-.. image:: images/13-09-S02E09-blade.png
+.. image:: images/13-09-S02E09-blade.webp
   :alt: Shot from the ninth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -165,7 +165,7 @@ Another new player shows up in New York: Blade. And he wants Morbius dead. It's 
 **The Immortal Vampire**
 ************************
 
-.. image:: images/13-10-S02E10-vampire.png
+.. image:: images/13-10-S02E10-vampire.webp
   :alt: Shot from the tenth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -180,7 +180,7 @@ The Morbius storyline reaches its conclusion without much conclusion. He kidnaps
 **Tablet of Time**
 ******************
 
-.. image:: images/13-11-S02E11-tablet.png
+.. image:: images/13-11-S02E11-tablet.webp
   :alt: Shot from the eleventh episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -195,7 +195,7 @@ The one where everybody is kidnapped. The crime lords showdown is back on the sp
 **Ravages of Time**
 *******************
 
-.. image:: images/13-12-S02E12-ravages.png
+.. image:: images/13-12-S02E12-ravages.webp
   :alt: Shot from the twelfth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -210,7 +210,7 @@ Now that's a monkey's paw. Silvermane reaches its goal for youth, but too much o
 **Shriek of the Vulture**
 *************************
 
-.. image:: images/13-13-S02E13-vulture.png
+.. image:: images/13-13-S02E13-vulture.webp
   :alt: Shot from the thirteenth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
@@ -225,7 +225,7 @@ For the surprise of all, Flash Thompson saves Spider-Man from the Vulture. This 
 **The Final Nightmare**
 ***********************
 
-.. image:: images/13-14-S02E14-nightmare.png
+.. image:: images/13-14-S02E14-nightmare.webp
   :alt: Shot from the fourteenth episode of the second season of the Spider-Man 1994 television series.
   :align: center
 
