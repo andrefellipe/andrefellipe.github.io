@@ -14,7 +14,7 @@
 &lt;li&gt;Save a new image with one of the operations applied.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;You can see &lt;strong&gt;The Swapper&lt;/strong&gt; in action below:&lt;/p&gt;
-&lt;img alt="Animated .gif that shows the user opening an image, swapping its regions and saving the new image." class="align-center" src="images/05-01-TheSwapperDemo.gif" /&gt;
+&lt;img alt="Animated .gif that shows the user opening an image, swapping its regions and saving the new image." class="align-center" src="images/05-01-TheSwapperDemo.webp" /&gt;
 &lt;p&gt;To develop this application, we need to know a little about the &lt;a class="reference external" href="https://docs.oracle.com/javase/10/docs/api/java/util/ArrayList.html"&gt;ArrayList&lt;/a&gt; class and the concatenation of &lt;strong&gt;Mat&lt;/strong&gt; objects with the OpenCV library. There's a lot of different ways to swap the regions. I've chosen this one for &lt;strong&gt;The Swapper&lt;/strong&gt; for no particular reason.&lt;/p&gt;
 &lt;div class="section" id="the-odd-image-problem"&gt;
 &lt;h2&gt;The odd image problem&lt;/h2&gt;
@@ -131,7 +131,7 @@
 &lt;li&gt;Save a new image with one of the operations applied.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;You can see the &lt;strong&gt;Playing with Pixels&lt;/strong&gt; application in action below:&lt;/p&gt;
-&lt;img alt="Animated .gif that shows the user opening an image, changing it to black, then to red, then to its negative, then restoring back to the original. Then, the user applies the negative to only one area and saves the new image." class="align-center" src="images/04-01-PlayingWithPixelsDemo.gif" /&gt;
+&lt;img alt="Animated .gif that shows the user opening an image, changing it to black, then to red, then to its negative, then restoring back to the original. Then, the user applies the negative to only one area and saves the new image." class="align-center" src="images/04-01-PlayingWithPixelsDemo.webp" /&gt;
 &lt;p&gt;Wow! There's a lot of noise in this &lt;strong&gt;.gif&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;Anyway, in this post, I won't explain everything step-by-step like previously. You can take a look at this &lt;a class="reference external" href="https://github.com/andrefellipe/dip/blob/master/src/Exercise02.java"&gt;link&lt;/a&gt; to see how I've created the user interface. To make things shorter, I will only explain parts of the most important methods.&lt;/p&gt;
 &lt;div class="section" id="determining-the-region-of-interest"&gt;
@@ -338,7 +338,7 @@
 &lt;p&gt;None. I just find her incredible and I'm loving her autobiography, 2011's Bossypants.&lt;/p&gt;
 &lt;p&gt;Anyway, today we'll build an application where the user can choose a file from its file system and, if it's a valid image, it gets displayed on the screen. Let's call it &lt;strong&gt;Image Viewer&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;You can see the final result below:&lt;/p&gt;
-&lt;img alt="Screenshot of the Image Viewer application showing a picture of Bossypants, Tina Fey's autobiography." class="align-center" src="images/03-01-ImageViewer.png" /&gt;
+&lt;img alt="Screenshot of the Image Viewer application showing a picture of Bossypants, Tina Fey's autobiography." class="align-center" src="images/03-01-ImageViewer.webp" /&gt;
 &lt;div class="section" id="creating-the-user-interface"&gt;
 &lt;h2&gt;Creating the user interface&lt;/h2&gt;
 &lt;p&gt;Inside the OpenCV library, we have a cross-platform GUI called &lt;a class="reference external" href="https://docs.opencv.org/3.4.3/d7/dfc/group__highgui.html"&gt;HighGUI&lt;/a&gt; and a method called &lt;a class="reference external" href="https://docs.opencv.org/3.4.3/d7/dfc/group__highgui.html#ga453d42fe4cb60e5723281a89973ee563"&gt;imshow()&lt;/a&gt;. With this method, we can create a window and display an image within it. This is an easy and quick way to create prototypes.&lt;/p&gt;
