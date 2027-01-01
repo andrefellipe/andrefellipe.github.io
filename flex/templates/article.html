@@ -23,6 +23,10 @@
            when=article.locale_date,
            category='<a href="%s/%s">%s</a>'|format(SITEURL, article.category.url, article.category)|safe) }}
 
+      {% if article.locale_modified and article.locale_modified != article.locale_date %}
+        &#8226; {{ _('Updated on %(when)s', when=article.locale_modified) }}
+      {% endif %}
+
       {% if 'post_stats' in PLUGINS %}
         &#8226; {{ article.stats['read_mins'] }} min read
       {% endif %}

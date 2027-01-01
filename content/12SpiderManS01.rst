@@ -2,7 +2,6 @@ Spider-Man: The Animated Series (Season 01)
 ###########################################
 
 :date: 2021-01-30 22:34
-:modified: 2021-01-30 22:34
 :tags: tv, spider-man
 :category: tv
 :slug: spider-man-season-one

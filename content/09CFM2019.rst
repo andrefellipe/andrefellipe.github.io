@@ -2,7 +2,6 @@ Quant boys, quant boys, whatcha gonna do
 ########################################
 
 :date: 2020-01-26 23:20
-:modified: 2020-01-26 23:20
 :tags: statistics, data science, python
 :category: portfolio
 :slug: cfm-2019

@@ -2,7 +2,6 @@ Hello World, Hello Pelican
 ##########################
 
 :date: 2018-08-29 01:30
-:modified: 2018-10-03 23:05
 :tags: pelican;
 :category: Introduction
 :slug: introduction

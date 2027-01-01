@@ -2,7 +2,6 @@ Day One
 #######
 
 :date: 2020-05-03 01:56
-:modified: 2020-05-03 01:56
 :tags: amazon, aws, work
 :category: work
 :slug: aws-day-one

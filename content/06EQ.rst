@@ -2,7 +2,6 @@ E&Q Online
 ##########
 
 :date: 2019-05-01 17:00
-:modified: 2019-05-01 17:00
 :tags: freelance, html, css, javascript, php
 :category: portfolio
 :slug: eq

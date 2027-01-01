@@ -2,7 +2,6 @@ Hello, OpenCV and Java
 #######################
 
 :date: 2018-08-29 16:50
-:modified: 2018-10-03 23:40
 :tags: java; opencv; dip
 :category: digital image processing
 :slug: opencv-java

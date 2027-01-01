@@ -2,7 +2,6 @@ Clear eyes, full hearts, can't lose
 ###################################
 
 :date: 2026-12-17 00:43
-:modified: 2026-12-17 00:43
 :tags: tv, friday-night-lights
 :category: tv
 :slug: friday-night-lights

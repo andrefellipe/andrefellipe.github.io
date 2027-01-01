@@ -2,7 +2,6 @@ This is the end, beautiful friend
 #################################
 
 :date: 2019-12-01 15:30
-:modified: 2019-12-01 15:30
 :tags: matlab, python, ufrn
 :category: portfolio
 :slug: ufrn-final-project

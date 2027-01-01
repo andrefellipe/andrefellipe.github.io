@@ -2,7 +2,6 @@ Spider-Man: The Animated Series (Season 05)
 ###########################################
 
 :date: 2025-10-26 09:48
-:modified: 2023-10-26 09:48
 :tags: tv, spider-man
 :category: tv
 :slug: spider-man-season-five

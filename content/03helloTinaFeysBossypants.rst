@@ -2,7 +2,6 @@ Hello, Tina Fey's Bossypants
 ############################
 
 :date: 10-17-2018 22:00
-:modified: 10-17-2018 22:00
 :tags: java; swing; opencv; dip
 :category: digital image processing
 :slug: tina-fey-opencv

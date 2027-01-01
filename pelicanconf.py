@@ -65,7 +65,7 @@ USE_LESS = True
 THEME = "./flex"
 
 PLUGIN_PATHS = ["./plugins"]
-PLUGINS = ['code_include']
+PLUGINS = ['code_include', 'git_modified']  # git_modified sets each post's modified date from git
 
 DISQUS_SITENAME = "andrefellipe"
 ADD_THIS_ID = 'ra-5ba05ddbeb328e87'

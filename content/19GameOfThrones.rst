@@ -2,7 +2,6 @@ Game of Thrones (Season 1)
 ##########################
 
 :date: 2026-12-22 18:41
-:modified: 2026-12-22 18:41
 :tags: tv, game-of-thrones
 :category: tv
 :slug: got-s01

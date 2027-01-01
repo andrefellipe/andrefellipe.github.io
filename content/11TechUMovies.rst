@@ -2,7 +2,6 @@ The Tech U Movies
 #################
 
 :date: 2020-08-09 06:58
-:modified: 2021-01-23 23:36
 :tags: amazon, aws, work, movies
 :category: movies
 :slug: tech-u-movies

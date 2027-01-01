@@ -2,7 +2,6 @@ Negative andre
 ##############
 
 :date: 10-21-2018 18:23
-:modified: 10-21-2018 18:23
 :tags: java; swing; opencv; dip
 :category: digital image processing
 :slug: negative-opencv

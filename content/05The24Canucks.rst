@@ -2,7 +2,6 @@ The 24 Canucks
 ##############
 
 :date: 10-23-2018 00:15
-:modified: 10-23-2018 00:15
 :tags: java; swing; opencv; dip
 :category: digital image processing
 :slug: swap-regions-opencv

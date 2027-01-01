@@ -2,7 +2,6 @@ Under Pressure
 ##############
 
 :date: 12-19-2026 10:43
-:modified: 12-19-2026 10:43
 :tags: rodlift
 :category: work
 :slug: rodlift
